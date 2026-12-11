@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sanyog Tusuju Shrestha – Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Sanyog Tusuju Shrestha, a customer-service-minded professional from Kathmandu, Nepal. Shows an introduction, key skills, education, languages and contact details. Navy and light-blue resume-style design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f9fb;--card:#fff;--ink:#1c2740;--muted:#5a667d;--navy:#26364f;--accent:#c9dde4;--line:#dbe5ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1624;--card:#18223a;--ink:#e8eef7;--muted:#9aa8c0;--navy:#8fb3d9;--accent:#233252;--line:#2a3856}}
+:root[data-theme="dark"]{--bg:#0f1624;--card:#18223a;--ink:#e8eef7;--muted:#9aa8c0;--navy:#8fb3d9;--accent:#233252;--line:#2a3856}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:20px;justify-content:center;padding:14px 12px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+nav a:hover{color:var(--navy)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{display:flex;gap:36px;align-items:center;padding:64px 0 48px;flex-wrap:wrap}
+.hero img{width:168px;height:168px;border-radius:50%;object-fit:cover;border:5px solid var(--accent);background:var(--accent)}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:0 0 10px;color:var(--navy);text-transform:uppercase;letter-spacing:-.01em;font-weight:800}
+.hero p{margin:0 0 20px;color:var(--muted);font-size:18px;max-width:520px}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;background:var(--navy);color:var(--bg);text-decoration:none;font-weight:600;margin-right:10px}
+.btn.alt{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 22px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.about{font-size:18px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card h3{margin:0 0 4px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:14px}
+.ico{width:36px;height:36px;border-radius:9px;background:var(--accent);color:var(--navy);display:grid;place-items:center;font-weight:800;margin-bottom:10px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{padding:8px 16px;border-radius:999px;background:var(--accent);color:var(--navy);font-weight:600;font-size:14px}
+.contact a{color:var(--navy);font-weight:600}
+.row{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 0 36px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<main class="wrap">
+<header class="hero">
+<img src="data:image/jpeg;base64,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" alt="Portrait of Sanyog Tusuju Shrestha">
+<div>
+<h1>Sanyog Tusuju Shrestha</h1>
+<p>Customer-focused and friendly professional from Kathmandu, ready to take on a challenging role.</p>
+<a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#skills">See my skills</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About me</h2>
+<p class="about">I’m looking for an opportunity that will build my skills and help me grow. I’m confident in fulfilling my duties and in my ability to handle customers’ problems calmly, effectively and efficiently, even in critical situations.</p>
+</section>
+
+<section id="skills">
+<h2>Key skills</h2>
+<div class="grid">
+<div class="card"><div class="ico">1</div><h3>Communication</h3><p>Clear communication and active listening.</p></div>
+<div class="card"><div class="ico">2</div><h3>Customer service</h3><p>Friendly behaviour and patience with guests.</p></div>
+<div class="card"><div class="ico">3</div><h3>Typing &amp; data entry</h3><p>Accurate typing, with basic computer skills.</p></div>
+<div class="card"><div class="ico">4</div><h3>Telephone etiquette</h3><p>Taking and passing on messages accurately.</p></div>
+<div class="card"><div class="ico">5</div><h3>Professional presence</h3><p>Neat presentation and grooming.</p></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education &amp; languages</h2>
+<div class="two">
+<div class="card"><h3>+2 (completed)</h3><p>Siddhartha Vanasthali Institute, Banasthali, Bagmati</p></div>
+<div class="card"><h3>Languages</h3><div class="chips" style="margin-top:10px"><span class="chip">English</span><span class="chip">Nepali</span><span class="chip">Hindi</span></div></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<div class="row"><span class="chip">Phone</span><a href="tel:+9779707490993">9707490993</a></div>
+<div class="row"><span class="chip">Email</span><a href="mailto:sanyogtusuju@gmail.com">sanyogtusuju@gmail.com</a></div>
+<div class="row"><span class="chip">Address</span><span>Kathmandu, 16 Banasthali</span></div>
+</section>
+</main>
+<footer>© Sanyog Tusuju Shrestha</footer>
+</body>
+</html>
